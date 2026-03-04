@@ -1,4 +1,12 @@
-# archivos temporales
+# archivos grandes de datos
+*.rds
+*.csv
+*.xlsx
+
+# carpetas de outputs
+output/
+
+# R
 .Rhistory
 .RData
 .Rproj.user
@@ -6,11 +14,3 @@
 # python
 __pycache__/
 *.pyc
-
-# datos pesados
-*.csv
-*.rds
-*.xlsx
-
-# sistema
-.DS_Store
