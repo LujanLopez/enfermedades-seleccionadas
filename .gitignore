@@ -1,0 +1,16 @@
+# archivos temporales
+.Rhistory
+.RData
+.Rproj.user
+
+# python
+__pycache__/
+*.pyc
+
+# datos pesados
+*.csv
+*.rds
+*.xlsx
+
+# sistema
+.DS_Store
